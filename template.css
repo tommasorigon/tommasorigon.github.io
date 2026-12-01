@@ -144,3 +144,8 @@ ul {
    color:#a3acb9;
    font-weight: bold;
 }
+/* Callouts: the body fills the whole box, so that display math is centred
+   in the callout rather than in a box as wide as its longest line. */
+.reveal .callout .callout-body {
+  flex-grow: 1;
+}

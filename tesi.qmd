@@ -44,59 +44,146 @@ L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore 
 
 <style>
 #thesis-filters {
-  display: grid;
-  grid-template-columns: 2fr repeat(3, 1fr);
-  gap: .6rem;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  margin-bottom: .8rem;
+  gap: .8rem 1.4rem;
+  margin: 1.2rem 0 1rem;
 }
-#thesis-filters label { grid-column: 1 / -2; cursor: pointer; }
-#thesis-filters button { justify-self: end; }
+#thesis-filters .search { position: relative; flex: 1 1 20rem; }
+#thesis-filters .break { flex-basis: 100%; height: 0; }
+#thesis-filters .search .bi {
+  position: absolute; left: .9rem; top: 50%; transform: translateY(-50%);
+  color: #888; pointer-events: none;
+}
+#thesis-filters input[type=search] { padding-left: 2.4rem; border-radius: 999px; }
+#thesis-filters fieldset {
+  display: flex; flex-wrap: wrap; gap: .35rem;
+  border: 0; margin: 0; padding: 0; min-width: 0;
+}
+#thesis-filters .chip { position: relative; margin: 0; cursor: pointer; }
+#thesis-filters .chip input { position: absolute; opacity: 0; pointer-events: none; }
+#thesis-filters .chip span {
+  display: inline-block;
+  padding: .22rem .8rem;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: #fff;
+  color: #444;
+  font-size: .85em;
+  line-height: 1.5;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+#thesis-filters .chip:hover span { border-color: #888; }
+#thesis-filters .chip input:checked + span { background: #333; border-color: #333; color: #fff; }
+#thesis-filters .chip input:focus-visible + span { outline: 2px solid #3232AA; outline-offset: 2px; }
+#thesis-filters .chip[data-degree=Triennale] input:checked + span { background: #3232AA; border-color: #3232AA; }
+#thesis-filters .chip[data-degree=Magistrale] input:checked + span { background: #FF8C00; border-color: #FF8C00; }
+#thesis-filters .chip[data-degree=Dottorato] input:checked + span { background: #DF0606; border-color: #DF0606; }
+#thesis-filters .chip .bi { margin-right: .3rem; }
+#thesis-filters select { width: auto; border-radius: 999px; color: #444; }
+#thesis-filters button[type=reset] {
+  margin-left: auto; border: 0; background: none; padding: 0;
+  color: #DF0606; font-size: .85em; text-decoration: underline;
+}
+#thesis-count { color: #555; margin-bottom: .4rem; }
 #theses [hidden] { display: none !important; }
 #theses table { width: 100%; font-size: .88em; }
+#theses thead th { white-space: nowrap; }
 #theses td { vertical-align: top; }
-#theses td:first-child { white-space: nowrap; }
-#theses tbody th { padding-top: 1.2rem; }
-#theses .group-count { font-weight: normal; color: #555; }
+#theses td:first-child { white-space: nowrap; color: #555; }
+#theses td:nth-child(3) { white-space: nowrap; }
+#theses th.group {
+  font-size: 1.25em;
+  padding: 1.8rem .5rem .35rem;
+  border-bottom: 2px solid currentColor;
+}
+#theses th.group.blue { color: #3232AA; }
+#theses th.group.orange { color: #FF8C00; }
+#theses th.group.darkred { color: #DF0606; }
+#theses .group-count { font-weight: normal; color: #555; font-size: .8em; }
+#theses th.status {
+  font-size: .78em;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: #777;
+  padding: .9rem .5rem .25rem;
+}
+#theses .visit { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
+#theses .visit-label { font-style: italic; }
 @media (max-width: 760px) {
-  #thesis-filters { grid-template-columns: 1fr 1fr; }
-  #thesis-filters input[type=search], #thesis-filters select:last-of-type { grid-column: 1 / -1; }
+  #thesis-filters { gap: .6rem 1rem; }
   #theses table, #theses tbody, #theses tr, #theses td, #theses th { display: block; }
-  #theses thead, #theses tr[data-abroad=no] td:last-child,
-  #theses td:nth-child(3):not(:has(a)) { display: none; }
+  #theses thead, #theses td:empty { display: none; }
   #theses td { border: 0; padding: .1rem 0; }
-  #theses td:first-child { float: right; color: #555; margin-left: .5rem; }
-  #theses td:nth-child(2) { font-weight: bold; }
-  #theses td:nth-child(5)::before { content: "Tesi all’estero · "; color: #555; }
-  #theses tr { padding: .5rem 0; border-bottom: 1px solid #ddd; }
+  #theses td:first-child { float: right; margin-left: .5rem; }
+  #theses td:nth-child(2) > :first-child { font-weight: bold; }
+  #theses tr[data-year] { padding: .5rem 0; border-bottom: 1px solid #ddd; }
+  #theses th.status { border: 0; padding-left: 0; }
 }
 </style>
 
 ::: {#theses}
 
+```{=html}
 <form id="thesis-filters" hidden role="search" aria-label="Filtra le tesi">
-  <input class="form-control" type="search" name="query" aria-label="Cerca nelle tesi" placeholder="Cerca per nome, sede o placement…">
-  <select class="form-select" name="degree" aria-label="Livello"><option value="">Tutti i livelli</option></select>
+  <div class="search">
+    <i class="bi bi-search" aria-hidden="true"></i>
+    <input class="form-control" type="search" name="query" aria-label="Cerca nelle tesi" placeholder="Cerca per nome, sede o placement…">
+  </div>
   <select class="form-select" name="year" aria-label="Anno"><option value="">Tutti gli anni</option></select>
-  <select class="form-select" name="status" aria-label="Stato"><option value="">Tutti gli stati</option></select>
-  <label><input type="checkbox" name="abroad"> Solo tesi all’estero</label>
-  <button class="btn btn-sm btn-outline-secondary" type="reset">Azzera filtri</button>
+  <span class="break"></span>
+  <fieldset data-name="degree"><legend class="visually-hidden">Livello</legend></fieldset>
+  <fieldset data-name="status"><legend class="visually-hidden">Stato</legend></fieldset>
+  <label class="chip"><input type="checkbox" name="abroad"><span><i class="bi bi-globe2" aria-hidden="true"></i>All’estero</span></label>
+  <button type="reset" hidden>Azzera filtri</button>
 </form>
+```
 
 ```{r}
 #| output: asis
 #| echo: false
 students <- read.csv("data/tesi.csv", colClasses = "character", fileEncoding = "UTF-8")
 degrees <- c(Triennale = "blue", Magistrale = "orange", Dottorato = "darkred")
+statuses <- c("In corso" = "In corso", Conclusa = "Concluse")
 stopifnot(
   all(students$degree %in% names(degrees)),
-  all(students$status %in% c("In corso", "Conclusa")),
+  all(students$status %in% names(statuses)),
   !anyDuplicated(students[c("degree", "first_name", "last_name", "year")])
 )
 
 tags <- htmltools::tags
 linked <- function(label, url) {
   if (nzchar(url)) tags$a(href = url, label) else label
+}
+short_year <- function(year) sub("^(\\d{4})/\\d{2}(\\d{2})$", "\\1/\\2", year)
+
+# Build inline HTML as a single string, so that no stray whitespace ends up
+# inside the parentheses or before the commas.
+linked_html <- function(label, url) {
+  as.character(htmltools::tagList(linked(label, url)))
+}
+visit_hosts <- function(host, host_url) {
+  if (!nzchar(host)) return("")
+  names <- trimws(strsplit(host, "|", fixed = TRUE)[[1]])
+  urls <- trimws(strsplit(host_url, "|", fixed = TRUE)[[1]])
+  if (!length(urls)) urls <- rep("", length(names))
+  stopifnot(length(names) == length(urls), all(nzchar(names)))
+  links <- mapply(linked_html, names, urls, USE.NAMES = FALSE)
+  if (length(links) > 1) {
+    links <- paste(paste(head(links, -1), collapse = ", "), "e", tail(links, 1))
+  }
+  paste0(" (", links, ")")
+}
+visit <- function(x) {
+  place <- paste(Filter(nzchar, c(x$institution, x$location)), collapse = ", ")
+  if (!nzchar(place) && !nzchar(x$host)) return(NULL)
+  tags$span(
+    class = "visit",
+    tags$span(class = "visit-label", "Tesi all’estero:"), " ",
+    htmltools::HTML(paste0(htmltools::htmlEscape(place), visit_hosts(x$host, x$host_url)))
+  )
 }
 
 student_row <- function(i) {
@@ -105,26 +192,27 @@ student_row <- function(i) {
   tags$tr(
     `data-year` = x$year, `data-status` = x$status,
     `data-abroad` = if (nzchar(x$institution)) "yes" else "no",
-    tags$td(x$year),
+    tags$td(short_year(x$year)),
     tags$td(
-      linked(name, x$website),
-      if (nzchar(x$degree_institution)) paste0(" (", x$degree_institution, ")")
+      tags$span(
+        linked(name, x$website),
+        if (nzchar(x$degree_institution)) paste0(" (", x$degree_institution, ")")
+      ),
+      visit(x)
     ),
     tags$td(
       if (nzchar(x$thesis)) linked("Tesi", x$thesis),
       if (nzchar(x$thesis) && nzchar(x$slides)) " · ",
       if (nzchar(x$slides)) linked("Slides", x$slides)
     ),
-    tags$td(if (x$status == "In corso") tags$em("in corso") else x$placement),
-    tags$td(
-      paste(Filter(nzchar, c(x$institution, x$location)), collapse = ", "),
-      if (nzchar(x$host_url)) {
-        tags$span("(", tags$a(href = x$host_url, .noWS = "outside", x$host), ")")
-      } else if (nzchar(x$host)) {
-        paste0("(", x$host, ")")
-      }
-    )
+    tags$td(if (x$status == "Conclusa") x$placement)
   )
+}
+
+status_heading <- function(status) {
+  tags$tr(`data-status-heading` = status, tags$th(
+    class = "status", scope = "rowgroup", colspan = 4, statuses[[status]]
+  ))
 }
 
 degree_group <- function(degree) {
@@ -133,14 +221,19 @@ degree_group <- function(degree) {
   x <- students[ids, ]
   ids <- ids[order(x$status != "In corso", -as.integer(substr(x$year, 1, 4)),
                    x$last_name, x$first_name)]
+  present <- names(statuses)[names(statuses) %in% x$status]
   tags$tbody(
     `data-degree` = degree,
     tags$tr(tags$th(
-      scope = "rowgroup", colspan = 5,
-      tags$span(class = degrees[[degree]], degree),
-      tags$span(class = "group-count", paste(" ·", length(ids)))
+      class = paste("group", degrees[[degree]]), scope = "rowgroup", colspan = 4,
+      degree, tags$span(class = "group-count", paste(" ·", length(ids)))
     )),
-    lapply(ids, student_row)
+    lapply(present, function(status) {
+      htmltools::tagList(
+        status_heading(status),
+        lapply(ids[students$status[ids] == status], student_row)
+      )
+    })
   )
 }
 
@@ -148,12 +241,14 @@ register <- tags$table(
   class = "table", `aria-label` = "Tesi in corso e concluse",
   tags$thead(tags$tr(
     tags$th("A.A."), tags$th("Candidata/o"), tags$th("Materiale"),
-    tags$th(tags$em("Placement")), tags$th("Tesi all’estero")
+    tags$th(tags$em("Placement"))
   )),
   lapply(names(degrees), degree_group)
 )
-cat(as.character(tags$p(id = "thesis-count", role = "status", paste(nrow(students), "tesi"))),
-    as.character(register), sep = "\n")
+# Raw HTML block: Pandoc must not reparse the table markup.
+cat("```{=html}",
+    as.character(tags$p(id = "thesis-count", role = "status", paste(nrow(students), "tesi"))),
+    as.character(register), "```", sep = "\n")
 ```
 
 <script src="assets/tesi.js" defer></script>

@@ -1,4 +1,5 @@
 ---
+pagetitle: "Short Bio"
 ---
 
 ## Academic positions {.central}

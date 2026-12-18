@@ -22,6 +22,7 @@ format:
   revealjs:
     output-file: hubbel_slides.html
 format-links: true
+categories: talk
 ---
 
 ## Warm thanks (statistical team)

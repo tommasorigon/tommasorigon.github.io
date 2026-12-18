@@ -23,6 +23,7 @@ format:
   revealjs:
     output-file: isba2026_slides.html
 format-links: true
+categories: talk
 ---
 
 ## Warm thanks (statistical team)

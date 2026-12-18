@@ -9,9 +9,24 @@ project:
 
 website:
   title: "Tommaso Rigon"
+  site-url: https://tommasorigon.github.io
+  favicon: images/favicon.svg
+  image: images/profile-bubble.jpg
+  open-graph: true
   search: false
+  page-footer:
+    left: "© 2026 Tommaso Rigon · University of Milano-Bicocca"
+    right:
+      - icon: envelope-at
+        href: "mailto:tommaso.rigon@unimib.it"
+        aria-label: Email
+      - icon: google
+        href: https://scholar.google.it/citations?user=vRRVHqgAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/tommasorigon
+        aria-label: GitHub
   navbar: 
-    title: false
     left:
       - href: index.qmd
         text: Home
@@ -46,3 +61,4 @@ format-links: false
 
 filters: 
   - remove-pause.lua
+  - bracket-links.lua

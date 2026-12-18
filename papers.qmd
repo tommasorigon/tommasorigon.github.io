@@ -1,4 +1,5 @@
 ---
+pagetitle: "Papers"
 ---
 
 ## Papers {.central}

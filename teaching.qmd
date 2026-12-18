@@ -1,4 +1,5 @@
 ---
+pagetitle: "Teaching & Slides"
 ---
 
 ## Teaching @ Unimib {.central}

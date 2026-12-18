@@ -19,9 +19,9 @@ pagetitle: "Papers"
 
 1. **Rigon, T.**, Hsu, C., and Dunson, D. B. (2026+). A Bayesian theory for estimation of biodiversity. *Statistical Science*, to appear. [[ArXiv]](https://arxiv.org/abs/2502.01333).
 
-1. Anceschi, N., Castiglione, C., **Rigon, T.**, Zanella, G., and Durante, D. (2026+).  Optimal and computationally tractable lower bounds for logistic log-likelihoods. *Biometrika*, to appear. [[Link]](https://doi.org/10.1093/biomet/asag060).
-
 1. Agnoletto, D., **Rigon, T.**, and Dunson, D. B. (2026+). Nonparametric predictive inference for discrete data via Metropolis-adjusted Dirichlet sequences. *Journal of the American Statistical Association (T&M)*, to appear. [[Link]](https://doi.org/10.1080/01621459.2026.2662438) [[Slides]](post/abaco26/abaco26.qmd).
+
+1. Anceschi, N., Castiglione, C., **Rigon, T.**, Zanella, G., and Durante, D. (2026). Optimal and computationally tractable lower bounds for logistic log-likelihoods. *Biometrika*, **113**(4), asag060. [[Link]](https://doi.org/10.1093/biomet/asag060).
 
 1. Ghilotti, L., Camerlenghi, F., and **Rigon, T.** (2026). Bayesian analysis of product feature allocation models. *Journal of the Royal Statistical Society Series B: Statistical Methodology*, **88**(2), 540-566. [[Link]](https://doi.org/10.1093/jrsssb/qkaf058) [[GitHub repository]](https://github.com/LGhilotti/ProductFormFA).
 

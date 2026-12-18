@@ -5,7 +5,7 @@ lang: it
 
 Sebbene talvolta vi sia una certa sovrapposizione, di norma [la didattica]{.blue}, soprattutto quella "di base", [non riflette gli interessi di ricerca]{.blue} di un docente. 
 
-Le tematiche di cui mi occupo sono: [applicazioni]{.orange} e [metodi]{.orange} di [statistica bayesiana]{.blue} (nonparametrica) & [statistica computazionale]{.blue}. Per maggiori informazioni, si consiglia di consultare la lista delle [pubblicazioni](papers.html), oppure la lista di tesi passate che trovate in questa pagina.
+Le tematiche di cui mi occupo sono: [applicazioni]{.orange} e [metodi]{.orange} di [statistica bayesiana]{.blue} (nonparametrica) & [statistica computazionale]{.blue}. Per maggiori informazioni, si consiglia di consultare la lista delle [pubblicazioni](papers.html), oppure l’elenco delle [tesi in corso e concluse](#studenti-e-tesi-passate).
 
 Nel caso di tesi triennali, ho talvolta seguito anche progetti di carattere più [applicativo]{.orange} (ad es. progetti legati ad uno stage esterno), oppure di [statistica metodologica classica]{.blue} (test d'ipotesi, metodi bootstrap, etc.).
 
@@ -38,9 +38,9 @@ Viene inoltre reso disponibile un [template LaTeX](files/template_tesi.zip). Se 
 <!-- Si suggeriscono inoltre le seguenti [linee guida per la scrittura di testi matematici](http://www-math.mit.edu/~poonen/papers/writing.pdf). -->
 
 
-## Studenti e tesi passate {.central}
+## Tesi in corso e concluse {#studenti-e-tesi-passate .central}
 
-Vengono riportati nel seguito alcuni degli studenti che ho seguito come relatore o correlatore negli anni passati, insieme al loro percorso successivo, quando noto. Non è una lista esaustiva.
+L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore o correlatore. Per le tesi in corso, le sedi estere indicate si riferiscono ai soggiorni previsti nel 2027. Per chi ha già conseguito il titolo, riporto anche il percorso successivo, quando noto.
 
 ::: {.small-table}
 
@@ -64,6 +64,13 @@ Vengono riportati nel seguito alcuni degli studenti che ho seguito come relatore
 | 2025/2026 | [Triennale]{.blue} | Antonio Urso |   | M.Sc. CLAMSES (Unimib) |  |
 | 2025/2026 | [Triennale]{.blue} | Giacomo Arrigoni | [Tesi](files/papers/Arrigoni_triennale_908854.pdf) | M.Sc. CLAMSES (Unimib) |  |
 | 2025/2026 | [Triennale]{.blue} | Francesco Badolato | [Tesi](files/papers/Badolato_triennale_909302.pdf) | M.Sc. CLAMSES (Unimib) |  |
+| 2026/2027 | [Triennale]{.blue} | Simone Cuzzocrea |   | *in corso* |  |
+| 2026/2027 | [Triennale]{.blue} | Alessandro Gabusi |   | *in corso* |  |
+| 2026/2027 | [Triennale]{.blue} | Matteo Mignogna |   | *in corso* |  |
+| 2026/2027 | [Triennale]{.blue} | Luca Monti |   | *in corso* |  |
+| 2026/2027 | [Triennale]{.blue} | Tommaso Moretti |   | *in corso* | CUNEF Universidad, Madrid, Spagna (Roi Naveiro) |
+| 2026/2027 | [Triennale]{.blue} | Ludovico Prünster |   | *in corso* |  |
+| 2026/2027 | [Triennale]{.blue} | Giacomo Silano |   | *in corso* |  |
 |  |  | **Laurea Magistrale** |  |  |  |
 | 2020/2021 | [Magistrale]{.orange} | [Davide Agnoletto](https://davideagno.github.io) | [Tesi](files/papers/Agnoletto_magistrale.pdf) | Ph.D. in Statistics (Unipd) |  |
 | 2022/2023 | [Magistrale]{.orange} | Gabriele Tinè | [Tesi](files/papers/Tine_magistrale_826904.pdf) | Data Scientist (IRCCS Istituto Nazionale dei Tumori) |  |
@@ -80,6 +87,9 @@ Vengono riportati nel seguito alcuni degli studenti che ho seguito come relatore
 | 2024/2025 | [Magistrale]{.orange} | Antonio Furfaro Serranò |   |   |  |
 | 2024/2025 | [Magistrale]{.orange} | Lucrezia Tusetti |   | Data Engineer (KPMG) |  |
 | 2025/2026 | [Magistrale]{.orange} | Stefano Andreoli |   | Ph.D. in Statistics (Duke) |  |
+| 2026/2027 | [Magistrale]{.orange} | Giulia Biloni |   | *in corso* | Harvard University, USA (Giovanni Parmigiani) |
+| 2026/2027 | [Magistrale]{.orange} | William D'Angelo |   | *in corso* | University of Jyväskylä, Finlandia (Jennifer Kampe) |
+| 2026/2027 | [Magistrale]{.orange} | Giuseppe Grattacaso |   | *in corso* | The Ohio State University, USA (Sally Paganin e Massimiliano Russo) |
 |  |  | **Dottorato di Ricerca** |  |  |  |
 | 2023 | [**Ph.D.**]{.darkred} (Duke) | [Alessandro Zito](https://alessandrozito.github.io/web/) | [Tesi](https://alessandrozito.github.io/web/files/thesis_alezito.pdf) - [Slides](https://alessandrozito.github.io/web/files/defense_alezito.pdf) | Postdoctoral researcher (Harvard) |  |
 | 2024 | [**Ph.D.**]{.darkred} | [Davide Agnoletto](https://davideagno.github.io) | [Tesi](https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf) | Postdoctoral researcher (Duke) |  |

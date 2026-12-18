@@ -110,7 +110,8 @@ L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore 
   color: #777;
   padding: .9rem .5rem .25rem;
 }
-#theses .visit, #theses .degree-institution, #theses .collaborators {
+#theses .degree-institution { font-size: .9em; color: #555; white-space: nowrap; }
+#theses .visit, #theses .collaborators {
   display: block; font-size: .9em; color: #555; margin-top: .1rem;
 }
 #theses .collaborators { font-style: italic; }
@@ -190,6 +191,21 @@ visit <- function(x) {
   )
 }
 
+institution_label <- function(name) {
+  if (!nzchar(name)) return(NULL)
+  label <- switch(name,
+    "Università degli Studi di Milano-Bicocca" = "UniMiB",
+    "Università di Padova" = "UniPD",
+    "Duke University" = "Duke",
+    name
+  )
+  tags$span(
+    class = "degree-institution", title = name,
+    tags$span(`aria-hidden` = "true", paste("·", label)),
+    tags$span(class = "visually-hidden", name)
+  )
+}
+
 student_row <- function(i) {
   x <- students[i, ]
   name <- paste(x$first_name, x$last_name)
@@ -199,9 +215,7 @@ student_row <- function(i) {
     tags$td(short_year(x$year)),
     tags$td(
       tags$span(linked(name, x$website)),
-      if (nzchar(x$degree_institution)) {
-        tags$span(class = "degree-institution", x$degree_institution)
-      },
+      institution_label(x$degree_institution),
       if (nzchar(x$collaborators)) {
         collaborators <- strsplit(x$collaborators, "|", fixed = TRUE)[[1]]
         tags$span(class = "collaborators", lang = "en",

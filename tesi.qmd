@@ -110,7 +110,10 @@ L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore 
   color: #777;
   padding: .9rem .5rem .25rem;
 }
-#theses .visit, #theses .degree-institution { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
+#theses .visit, #theses .degree-institution, #theses .collaborators {
+  display: block; font-size: .9em; color: #555; margin-top: .1rem;
+}
+#theses .collaborators { font-style: italic; }
 #theses .visit-label { font-style: italic; }
 #theses .phd { color: #DF0606; margin-right: .35rem; }
 @media (max-width: 760px) {
@@ -198,6 +201,11 @@ student_row <- function(i) {
       tags$span(linked(name, x$website)),
       if (nzchar(x$degree_institution)) {
         tags$span(class = "degree-institution", x$degree_institution)
+      },
+      if (nzchar(x$collaborators)) {
+        collaborators <- strsplit(x$collaborators, "|", fixed = TRUE)[[1]]
+        tags$span(class = "collaborators", lang = "en",
+                  paste("with", paste(collaborators, collapse = " and ")))
       },
       visit(x)
     ),

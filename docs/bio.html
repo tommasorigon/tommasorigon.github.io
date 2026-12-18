@@ -62,9 +62,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Short Bio">
-<meta property="og:description" content="">
-<meta property="og:image" content="https://tommasorigon.github.io/images/profile-bubble.jpg">
+<meta property="og:image" content="https://tommasorigon.github.io/images/logoB.png">
 <meta property="og:site_name" content="Tommaso Rigon">
+<meta property="og:image:alt" content="">
+<meta property="og:image:height" content="1731">
+<meta property="og:image:width" content="1605">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -125,47 +127,130 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<style>
+.bio-entry {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  column-gap: 1.75rem;
+  padding: 1.35rem 0;
+}
+.bio-entry + .bio-entry { border-top: 1px solid var(--bs-border-color); }
+.bio-entry p { margin: 0; }
+.bio-entry > p:first-child {
+  grid-row: 1 / 3;
+  text-align: center;
+  padding-top: .2rem;
+}
+.bio-entry img {
+  width: 100%;
+  height: 4.5rem;
+  object-fit: contain;
+}
+.bio-entry .bio-heading {
+  align-self: center;
+  color: #595959;
+  font-size: .92em;
+}
+.bio-heading .blue { font-size: 1.27em; }
+.bio-heading .blue a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration-color: transparent;
+}
+.bio-heading .blue a:hover { text-decoration-color: currentColor; }
+.bio-details { grid-column: 2; }
+.bio-details p { margin-top: .65rem; }
+.bio-details p:has(.period) {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1rem;
+}
+.bio-details .period {
+  color: #555;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-size: .92em;
+}
+.bio-details p:has(.degree) + p { margin-top: .25rem; }
+.bio-details p:has(.degree) ~ p:has(.degree) { margin-top: 1.2rem; }
+@media (max-width: 760px) {
+  .bio-entry { grid-template-columns: 4.8rem minmax(0, 1fr); column-gap: 1rem; }
+  .bio-entry > p:first-child { grid-row: 1; align-self: center; padding: 0; }
+  .bio-entry img { height: 3.25rem; }
+  .bio-details { grid-column: 1 / -1; }
+  .bio-details p:has(.period) { flex-direction: column; gap: 0; }
+  .bio-details .period { font-size: .85em; }
+  .bio-entry .bio-heading { text-wrap: balance; }
+}
+</style>
 <section id="academic-positions" class="level2 central">
 <h2 class="central anchored" data-anchor-id="academic-positions">Academic positions</h2>
-<p><span class="blue">University of Milano-Bicocca</span>, Department of Economics, Management and Statistics (DEMS), Milan, Italy.</p>
-<ul>
-<li>Associate Professor (<em>Professore Associato</em>), 2026 - Present</li>
-<li>Senior Assistant Professor (<em>RTD-B</em>), 2023 - 2026</li>
-<li>Junior Assistant Professor (<em>RTD-A</em>), 2020 - 2023</li>
-</ul>
+<div class="bio-entry">
+<p><img src="images/logoB.png" class="img-fluid" alt=""></p>
+<div class="bio-heading">
+<p><span class="blue">University of Milano-Bicocca</span><br>
+Department of Economics, Management and Statistics (DEMS) · Milan, Italy</p>
+</div>
+<div class="bio-details">
+<p><span class="role">Associate Professor (<em>Professore Associato</em>)</span> <span class="period">2026–Present</span></p>
+<p><span class="role">Senior Assistant Professor (<em>RTD-B</em>)</span> <span class="period">2023–2026</span></p>
+<p><span class="role">Junior Assistant Professor (<em>RTD-A</em>)</span> <span class="period">2020–2023</span></p>
+</div>
+</div>
 <!-- [I am currently an [Assistant Professor](https://en.unimib.it/tommaso-rigon) (_RTD-B_) at [University of Milano-Bicocca](https://en.unimib.it). I have been a fixed-term Assistant Professor (_RTD-A_), at the same institution from 2020 to 2023.]{.small} -->
-<p><span class="blue">Duke University</span>, Department of Statistical Science, Durham (NC), U.S.A.</p>
-<ul>
-<li>Postdoctoral Associate, 2020 - 2020</li>
-<li>Research Associate, 2019 - 2020</li>
-</ul>
-<p>I worked with prof. <a href="https://scholars.duke.edu/person/Amy.Herring">Amy Herring</a> and prof. <a href="https://scholars.duke.edu/person/dunson">David Dunson</a>. My research focused on Bayesian methods for robust clustering, dimensionality reduction, and sequential species discovery.</p>
-<p><span class="blue">Collegio Carlo Alberto</span>, Fondazione “de Castro” and Collegio Carlo Alberto, Turin, Italy.</p>
-<ul>
-<li>Research Affiliate, 2017 - 2020</li>
-</ul>
-<p>I have been a Research Affiliate at the <a href="https://www.carloalberto.org/research/statistics-initiative/">Statistics initiative</a>.</p>
+<div class="bio-entry">
+<p><img src="images/duke.svg" class="img-fluid" alt=""></p>
+<div class="bio-heading">
+<p><span class="blue">Duke University</span><br>
+Department of Statistical Science · Durham, NC, USA</p>
+</div>
+<div class="bio-details">
+<p><span class="role">Postdoctoral Associate</span> <span class="period">2020</span></p>
+<p><span class="role">Research Associate</span> <span class="period">2019–2020</span></p>
+<p>I worked with <a href="https://scholars.duke.edu/person/Amy.Herring">Amy Herring</a> and <a href="https://scholars.duke.edu/person/dunson">David Dunson</a> on Bayesian methods for robust clustering, dimensionality reduction, and sequential species discovery.</p>
+</div>
+</div>
+<div class="bio-entry">
+<p><img src="images/logoCCA.png" class="img-fluid" alt=""></p>
+<div class="bio-heading">
+<p><span class="blue">Collegio Carlo Alberto</span><br>
+Fondazione “de Castro” and Collegio Carlo Alberto · Turin, Italy</p>
+</div>
+<div class="bio-details">
+<p><span class="role">Research Affiliate, <a href="https://www.carloalberto.org/research/statistics-initiative/">Statistics Initiative</a></span> <span class="period">2017–2020</span></p>
+</div>
+</div>
 </section>
 <section id="education" class="level2 central">
 <h2 class="central anchored" data-anchor-id="education">Education</h2>
-<p><span class="blue">Ph.D.&nbsp;in Statistical Sciences</span>, <a href="https://www.unibocconi.eu/">Bocconi University</a>, Milan, Italy.</p>
-<ul>
-<li><p>Thesis title: <a href="files/papers/PhDThesis.pdf"><em>Finite-dimensional nonparametric priors: theory and applications</em></a>.</p></li>
-<li><p>I worked under the joint supervision of prof. <a href="http://mypage.unibocconi.eu/antoniolijoi/">Antonio Lijoi</a> and prof. <a href="http://mypage.unibocconi.eu/igorpruenster/">Igor Prünster</a>.</p></li>
-</ul>
-<p>Period 2015–2020. Ph.D.&nbsp;awarded with honors.</p>
-<p><span class="blue">M.Sc. in Statistical Sciences</span>, <a href="https://www.unipd.it">University of Padova</a>, Padua, Italy.</p>
-<ul>
-<li><p>Thesis title: <a href="http://tesi.cab.unipd.it/49380/1/Rigon_Tommaso.pdf"><em>Functional telecommunication data: a Bayesian nonparametric approach</em></a>.</p></li>
-<li><p>Advisor: <a href="https://homes.stat.unipd.it/brunoscarpa/">Bruno Scarpa</a>.</p></li>
-</ul>
-<p>Period 2013–2015. Final mark: 110/110 cum laude.</p>
-<p><span class="blue">B.Sc. in Statistics, Economics &amp; Finance</span>, <a href="https://www.unipd.it">University of Padova</a>, Padua, Italy.</p>
-<ul>
-<li><p>Thesis title: <a href="http://tesi.cab.unipd.it/42884/1/Rigon_Tommaso.pdf">Box-Cox transformation: an analysis based on the likelihood</a>.</p></li>
-<li><p>Advisor: <a href="https://homes.stat.unipd.it/nicolasartori/en/content/home">Nicola Sartori</a>.</p></li>
-</ul>
-<p>Period 2010–2013. Final mark: 110/110 cum laude.</p>
+<div class="bio-entry">
+<p><img src="images/bocconi.svg" class="img-fluid" alt=""></p>
+<div class="bio-heading">
+<p><span class="blue"><a href="https://www.unibocconi.eu/">Bocconi University</a></span><br>
+Milan, Italy</p>
+</div>
+<div class="bio-details">
+<p><span class="degree"><strong>Ph.D.&nbsp;in Statistical Sciences</strong>, with honors</span> <span class="period">2015–2020</span></p>
+<p><a href="files/papers/PhDThesis.pdf"><em>Finite-dimensional nonparametric priors: theory and applications</em></a><br>
+Supervisors: <a href="http://mypage.unibocconi.eu/antoniolijoi/">Antonio Lijoi</a> and <a href="http://mypage.unibocconi.eu/igorpruenster/">Igor Prünster</a>.</p>
+</div>
+</div>
+<div class="bio-entry">
+<p><img src="images/logoP.png" class="img-fluid" alt=""></p>
+<div class="bio-heading">
+<p><span class="blue"><a href="https://www.unipd.it">University of Padova</a></span><br>
+Padua, Italy</p>
+</div>
+<div class="bio-details">
+<p><span class="degree"><strong>M.Sc. in Statistical Sciences</strong>, 110/110 cum laude</span> <span class="period">2013–2015</span></p>
+<p><a href="http://tesi.cab.unipd.it/49380/1/Rigon_Tommaso.pdf"><em>Functional telecommunication data: a Bayesian nonparametric approach</em></a><br>
+Advisor: <a href="https://homes.stat.unipd.it/brunoscarpa/">Bruno Scarpa</a>.</p>
+<p><span class="degree"><strong>B.Sc. in Statistics, Economics &amp; Finance</strong>, 110/110 cum laude</span> <span class="period">2010–2013</span></p>
+<p><a href="http://tesi.cab.unipd.it/42884/1/Rigon_Tommaso.pdf"><em>Box-Cox transformation: an analysis based on the likelihood</em></a><br>
+Advisor: <a href="https://homes.stat.unipd.it/nicolasartori/en/content/home">Nicola Sartori</a>.</p>
+</div>
+</div>
 
 
 </section>

@@ -2,52 +2,150 @@
 pagetitle: "Short Bio"
 ---
 
+<style>
+.bio-entry {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  column-gap: 1.75rem;
+  padding: 1.35rem 0;
+}
+.bio-entry + .bio-entry { border-top: 1px solid var(--bs-border-color); }
+.bio-entry p { margin: 0; }
+.bio-entry > p:first-child {
+  grid-row: 1 / 3;
+  text-align: center;
+  padding-top: .2rem;
+}
+.bio-entry img {
+  width: 100%;
+  height: 4.5rem;
+  object-fit: contain;
+}
+.bio-entry .bio-heading {
+  align-self: center;
+  color: #595959;
+  font-size: .92em;
+}
+.bio-heading .blue { font-size: 1.27em; }
+.bio-heading .blue a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration-color: transparent;
+}
+.bio-heading .blue a:hover { text-decoration-color: currentColor; }
+.bio-details { grid-column: 2; }
+.bio-details p { margin-top: .65rem; }
+.bio-details p:has(.period) {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1rem;
+}
+.bio-details .period {
+  color: #555;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-size: .92em;
+}
+.bio-details p:has(.degree) + p { margin-top: .25rem; }
+.bio-details p:has(.degree) ~ p:has(.degree) { margin-top: 1.2rem; }
+@media (max-width: 760px) {
+  .bio-entry { grid-template-columns: 4.8rem minmax(0, 1fr); column-gap: 1rem; }
+  .bio-entry > p:first-child { grid-row: 1; align-self: center; padding: 0; }
+  .bio-entry img { height: 3.25rem; }
+  .bio-details { grid-column: 1 / -1; }
+  .bio-details p:has(.period) { flex-direction: column; gap: 0; }
+  .bio-details .period { font-size: .85em; }
+  .bio-entry .bio-heading { text-wrap: balance; }
+}
+</style>
+
 ## Academic positions {.central}
 
-[University of Milano-Bicocca]{.blue}, Department of Economics, Management and Statistics (DEMS), Milan, Italy.
+:::: {.bio-entry}
+![](images/logoB.png){fig-alt=""}
 
-- Associate Professor (*Professore Associato*), 2026 - Present
-- Senior Assistant Professor (*RTD-B*), 2023 - 2026
-- Junior Assistant Professor (*RTD-A*), 2020 - 2023
+::: {.bio-heading}
+[University of Milano-Bicocca]{.blue}\
+Department of Economics, Management and Statistics (DEMS) · Milan, Italy
+:::
+
+::: {.bio-details}
+[Associate Professor (*Professore Associato*)]{.role} [2026–Present]{.period}
+
+[Senior Assistant Professor (*RTD-B*)]{.role} [2023–2026]{.period}
+
+[Junior Assistant Professor (*RTD-A*)]{.role} [2020–2023]{.period}
+:::
+::::
 
 <!-- [I am currently an [Assistant Professor](https://en.unimib.it/tommaso-rigon) (_RTD-B_) at [University of Milano-Bicocca](https://en.unimib.it). I have been a fixed-term Assistant Professor (_RTD-A_), at the same institution from 2020 to 2023.]{.small} -->
 
-[Duke University]{.blue}, Department of Statistical Science, Durham (NC), U.S.A.
+:::: {.bio-entry}
+![](images/duke.svg){fig-alt=""}
 
-- Postdoctoral Associate, 2020 - 2020
-- Research Associate, 2019 - 2020
+::: {.bio-heading}
+[Duke University]{.blue}\
+Department of Statistical Science · Durham, NC, USA
+:::
 
-I worked with prof. [Amy Herring](https://scholars.duke.edu/person/Amy.Herring) and prof. [David Dunson](https://scholars.duke.edu/person/dunson). My research focused on Bayesian methods for robust clustering, dimensionality reduction, and sequential species discovery.
+::: {.bio-details}
+[Postdoctoral Associate]{.role} [2020]{.period}
 
-[Collegio Carlo Alberto]{.blue}, Fondazione "de Castro" and Collegio Carlo Alberto, Turin, Italy.
+[Research Associate]{.role} [2019–2020]{.period}
 
-- Research Affiliate, 2017 - 2020
+I worked with [Amy Herring](https://scholars.duke.edu/person/Amy.Herring) and [David Dunson](https://scholars.duke.edu/person/dunson) on Bayesian methods for robust clustering, dimensionality reduction, and sequential species discovery.
+:::
+::::
 
-I have been a Research Affiliate at the [Statistics initiative](https://www.carloalberto.org/research/statistics-initiative/).
+:::: {.bio-entry}
+![](images/logoCCA.png){fig-alt=""}
 
+::: {.bio-heading}
+[Collegio Carlo Alberto]{.blue}\
+Fondazione "de Castro" and Collegio Carlo Alberto · Turin, Italy
+:::
+
+::: {.bio-details}
+[Research Affiliate, [Statistics Initiative](https://www.carloalberto.org/research/statistics-initiative/)]{.role} [2017–2020]{.period}
+:::
+::::
 
 ## Education {.central}
 
-[Ph.D. in Statistical Sciences]{.blue}, [Bocconi University](https://www.unibocconi.eu/), Milan, Italy.
+:::: {.bio-entry}
+![](images/bocconi.svg){fig-alt=""}
 
-- Thesis title: [*Finite-dimensional nonparametric priors: theory and applications*](files/papers/PhDThesis.pdf).  
+::: {.bio-heading}
+[[Bocconi University](https://www.unibocconi.eu/)]{.blue}\
+Milan, Italy
+:::
 
-- I worked under the joint supervision of prof. [Antonio Lijoi](http://mypage.unibocconi.eu/antoniolijoi/) and prof. [Igor Prünster](http://mypage.unibocconi.eu/igorpruenster/). 
+::: {.bio-details}
+[**Ph.D. in Statistical Sciences**, with honors]{.degree} [2015–2020]{.period}
 
-Period 2015--2020. Ph.D. awarded with honors.
+[*Finite-dimensional nonparametric priors: theory and applications*](files/papers/PhDThesis.pdf)\
+Supervisors: [Antonio Lijoi](http://mypage.unibocconi.eu/antoniolijoi/) and [Igor Prünster](http://mypage.unibocconi.eu/igorpruenster/).
+:::
+::::
 
-[M.Sc. in Statistical Sciences]{.blue}, [University of Padova](https://www.unipd.it), Padua, Italy.
+:::: {.bio-entry}
+![](images/logoP.png){fig-alt=""}
 
-- Thesis title: [*Functional telecommunication data: a Bayesian nonparametric approach*](http://tesi.cab.unipd.it/49380/1/Rigon_Tommaso.pdf). 
+::: {.bio-heading}
+[[University of Padova](https://www.unipd.it)]{.blue}\
+Padua, Italy
+:::
 
-- Advisor: [Bruno Scarpa](https://homes.stat.unipd.it/brunoscarpa/).
+::: {.bio-details}
+[**M.Sc. in Statistical Sciences**, 110/110 cum laude]{.degree} [2013–2015]{.period}
 
-Period 2013--2015. Final mark: 110/110 cum laude.
+[*Functional telecommunication data: a Bayesian nonparametric approach*](http://tesi.cab.unipd.it/49380/1/Rigon_Tommaso.pdf)\
+Advisor: [Bruno Scarpa](https://homes.stat.unipd.it/brunoscarpa/).
 
-[B.Sc. in Statistics, Economics & Finance]{.blue}, [University of Padova](https://www.unipd.it), Padua, Italy.
+[**B.Sc. in Statistics, Economics & Finance**, 110/110 cum laude]{.degree} [2010–2013]{.period}
 
-- Thesis title: [Box-Cox transformation: an analysis based on the likelihood](http://tesi.cab.unipd.it/42884/1/Rigon_Tommaso.pdf). 
-
-- Advisor: [Nicola Sartori](https://homes.stat.unipd.it/nicolasartori/en/content/home).
-
-Period 2010--2013. Final mark: 110/110 cum laude.
+[*Box-Cox transformation: an analysis based on the likelihood*](http://tesi.cab.unipd.it/42884/1/Rigon_Tommaso.pdf)\
+Advisor: [Nicola Sartori](https://homes.stat.unipd.it/nicolasartori/en/content/home).
+:::
+::::

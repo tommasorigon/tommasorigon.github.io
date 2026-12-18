@@ -236,6 +236,7 @@ ul.task-list li input[type="checkbox"] {
 }
 #theses .visit { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
 #theses .visit-label { font-style: italic; }
+#theses .phd { color: #DF0606; margin-right: .35rem; }
 @media (max-width: 760px) {
   #thesis-filters { gap: .6rem 1rem; }
   #theses table, #theses tbody, #theses tr, #theses td, #theses th { display: block; }
@@ -261,316 +262,520 @@ ul.task-list li input[type="checkbox"] {
   <button type="reset" hidden="">Azzera filtri</button>
 </form>
 <p id="thesis-count" role="status">45 tesi</p>
-
-<table class="table caption-top" aria-label="Tesi in corso e concluse">
-<thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">A.A.</th>
-<th data-quarto-table-cell-role="th">Candidata/o</th>
-<th data-quarto-table-cell-role="th">Materiale</th>
-<th data-quarto-table-cell-role="th"><em>Placement</em></th>
-</tr>
-</thead>
-<tbody data-degree="Triennale">
-<tr class="odd">
-<th colspan="4" class="group blue" data-quarto-table-cell-role="th" scope="rowgroup">Triennale <span class="group-count"> · 24</span></th>
-</tr>
-<tr class="even" data-status-heading="In corso">
-<th colspan="4" class="status" data-quarto-table-cell-role="th" scope="rowgroup">In corso</th>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Simone Cuzzocrea</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Alessandro Gabusi</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Matteo Mignogna</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Luca Monti</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="yes">
-<td>2026/27</td>
-<td><span>Tommaso Moretti</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> CUNEF Universidad, Madrid, Spagna (<a href="https://www.cunef.edu/claustro-e-investigacion/naveiro-flores-roi/">Roi Naveiro</a>) </span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Ludovico Prünster</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Giacomo Silano</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-status-heading="Conclusa">
-<th colspan="4" class="status" data-quarto-table-cell-role="th" scope="rowgroup">Concluse</th>
-</tr>
-<tr class="odd" data-year="2025/2026" data-status="Conclusa" data-abroad="no">
-<td>2025/26</td>
-<td><span>Giacomo Arrigoni</span></td>
-<td><a href="files/papers/Arrigoni_triennale_908854.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2025/2026" data-status="Conclusa" data-abroad="no">
-<td>2025/26</td>
-<td><span>Francesco Badolato</span></td>
-<td><a href="files/papers/Badolato_triennale_909302.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="odd" data-year="2025/2026" data-status="Conclusa" data-abroad="no">
-<td>2025/26</td>
-<td><span>Enrico Maria Pedol</span></td>
-<td></td>
-<td>M.Sc. in Statistics and Data Science (LMU Munich)</td>
-</tr>
-<tr class="even" data-year="2025/2026" data-status="Conclusa" data-abroad="no">
-<td>2025/26</td>
-<td><span>Antonio Urso</span></td>
-<td></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Federico Boiocchi</span></td>
-<td><a href="files/papers/Boiocchi_triennale_895221.pdf">Tesi</a></td>
-<td>M.Sc. DSBA (Bocconi)</td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Anna Ciapparelli</span></td>
-<td></td>
-<td>M.Sc. DSBA (Bocconi)</td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Giulio Maria Parisi</span></td>
-<td></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Giovanni Pomati</span></td>
-<td></td>
-<td>M.Sc. in Statistics (EPFL)</td>
-</tr>
-<tr class="odd" data-year="2023/2024" data-status="Conclusa" data-abroad="no">
-<td>2023/24</td>
-<td><span>Stefano Andreoli</span></td>
-<td><a href="files/papers/Andreoli_triennale_880053.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2023/2024" data-status="Conclusa" data-abroad="no">
-<td>2023/24</td>
-<td><span>Riccardo Cicuttin</span></td>
-<td><a href="files/papers/Cicuttin_triennale_879735.pdf">Tesi</a></td>
-<td>M.Sc. in Mathematical Engineering (Polimi)</td>
-</tr>
-<tr class="odd" data-year="2022/2023" data-status="Conclusa" data-abroad="no">
-<td>2022/23</td>
-<td><span>Giulia De Innocentiis</span></td>
-<td><a href="files/papers/DeInnocentiis_triennale_865084.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2022/2023" data-status="Conclusa" data-abroad="no">
-<td>2022/23</td>
-<td><span>Tommaso Menghini</span></td>
-<td><a href="files/papers/Menghini_triennale_864946.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="odd" data-year="2022/2023" data-status="Conclusa" data-abroad="no">
-<td>2022/23</td>
-<td><span>Marco Nobili</span></td>
-<td></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2021/2022" data-status="Conclusa" data-abroad="no">
-<td>2021/22</td>
-<td><span>Marco Carrettoni</span></td>
-<td><a href="files/papers/Carrettoni_triennale_851292.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="odd" data-year="2021/2022" data-status="Conclusa" data-abroad="no">
-<td>2021/22</td>
-<td><span> <a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a> </span></td>
-<td></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="even" data-year="2021/2022" data-status="Conclusa" data-abroad="no">
-<td>2021/22</td>
-<td><span>Erica Delvino</span></td>
-<td><a href="files/papers/Delvino_triennale_851269.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-<tr class="odd" data-year="2021/2022" data-status="Conclusa" data-abroad="no">
-<td>2021/22</td>
-<td><span> <a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a> </span></td>
-<td><a href="files/papers/Petranzan_triennale_858541.pdf">Tesi</a></td>
-<td>M.Sc. CLAMSES (Unimib)</td>
-</tr>
-</tbody>
-<tbody data-degree="Magistrale">
-<tr class="odd">
-<th colspan="4" class="group orange" data-quarto-table-cell-role="th" scope="rowgroup">Magistrale <span class="group-count"> · 19</span></th>
-</tr>
-<tr class="even" data-status-heading="In corso">
-<th colspan="4" class="status" data-quarto-table-cell-role="th" scope="rowgroup">In corso</th>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="yes">
-<td>2026/27</td>
-<td><span>Giulia Biloni</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> Harvard University, USA (<a href="https://hsph.harvard.edu/profile/giovanni-parmigiani/">Giovanni Parmigiani</a>) </span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2026/2027" data-status="In corso" data-abroad="yes">
-<td>2026/27</td>
-<td><span>William D'Angelo</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> University of Jyväskylä, Finlandia (<a href="https://www.jyu.fi/en/people/jennifer-kampe">Jennifer Kampe</a>) </span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-year="2026/2027" data-status="In corso" data-abroad="yes">
-<td>2026/27</td>
-<td><span>Giuseppe Grattacaso</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> The Ohio State University, USA (<a href="https://stat.osu.edu/people/paganin.1">Sally Paganin</a> e <a href="https://stat.osu.edu/people/russo.325">Massimiliano Russo</a>) </span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2026/2027" data-status="In corso" data-abroad="no">
-<td>2026/27</td>
-<td><span>Emanuele Saccardo</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-status-heading="Conclusa">
-<th colspan="4" class="status" data-quarto-table-cell-role="th" scope="rowgroup">Concluse</th>
-</tr>
-<tr class="even" data-year="2025/2026" data-status="Conclusa" data-abroad="no">
-<td>2025/26</td>
-<td><span>Stefano Andreoli</span></td>
-<td></td>
-<td>Ph.D. in Statistics (Duke)</td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Gaia Addis</span></td>
-<td></td>
-<td>Data Scientist (Cosmo)</td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Francesco Bosco</span></td>
-<td></td>
-<td>Credit Risk Consultant (KPMG)</td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span> <a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a> </span></td>
-<td><a href="files/papers/Colello_magistrale.pdf">Tesi</a></td>
-<td>Ph.D. in Statistics (UT Austin)</td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="yes">
-<td>2024/25</td>
-<td><span>Lidia Dell'Elba</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> NUS, Singapore (<a href="https://discovery.nus.edu.sg/13583-maria-de-iorio">prof.ssa Maria De Iorio</a>) </span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Antonio Furfaro Serranò</span></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Tommaso Menghini</span></td>
-<td><a href="files/papers/Menghini_magistrale.pdf">Tesi</a> · <a href="files/papers/Menghini_magistrale_slides.pdf">Slides</a></td>
-<td>Statistician (Sigma Consulting)</td>
-</tr>
-<tr class="odd" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Maria Regina Mucilli</span></td>
-<td><a href="files/papers/Mucilli_magistrale_872352.pdf">Tesi</a> · <a href="files/papers/Mucilli_magistrale_slides.pdf">Slides</a></td>
-<td>Ph.D. in Economics, Statistics and Data Science (Unimib)</td>
-</tr>
-<tr class="even" data-year="2024/2025" data-status="Conclusa" data-abroad="no">
-<td>2024/25</td>
-<td><span>Lucrezia Tusetti</span></td>
-<td></td>
-<td>Data Engineer (KPMG)</td>
-</tr>
-<tr class="odd" data-year="2023/2024" data-status="Conclusa" data-abroad="no">
-<td>2023/24</td>
-<td><span>Luna Cantaroni</span></td>
-<td><a href="files/papers/Cantaroni_magistrale.pdf">Tesi</a></td>
-<td>Data Scientist (PwC)</td>
-</tr>
-<tr class="even" data-year="2023/2024" data-status="Conclusa" data-abroad="no">
-<td>2023/24</td>
-<td><span>Marco Carrettoni</span></td>
-<td></td>
-<td>Credit Risk Consultant (KPMG)</td>
-</tr>
-<tr class="odd" data-year="2023/2024" data-status="Conclusa" data-abroad="no">
-<td>2023/24</td>
-<td><span> <a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a> </span></td>
-<td><a href="files/papers/Petranzan_magistrale_858541.pdf">Tesi</a></td>
-<td>Ph.D. in Economics, Statistics and Data Science (Unimib)</td>
-</tr>
-<tr class="even" data-year="2022/2023" data-status="Conclusa" data-abroad="yes">
-<td>2022/23</td>
-<td><span>Christian Arlenghi</span> <span class="visit"> <span class="visit-label">Tesi all’estero:</span> Oxford, UK (<a href="https://francescorampazzo.com">prof. Francesco Rampazzo</a>) </span></td>
-<td></td>
-<td>Data Analyst (Deloitte)</td>
-</tr>
-<tr class="odd" data-year="2022/2023" data-status="Conclusa" data-abroad="no">
-<td>2022/23</td>
-<td><span>Gabriele Tinè</span></td>
-<td><a href="files/papers/Tine_magistrale_826904.pdf">Tesi</a></td>
-<td>Data Scientist (IRCCS Istituto Nazionale dei Tumori)</td>
-</tr>
-<tr class="even" data-year="2020/2021" data-status="Conclusa" data-abroad="no">
-<td>2020/21</td>
-<td><span> <a href="https://davideagno.github.io">Davide Agnoletto</a> </span></td>
-<td><a href="files/papers/Agnoletto_magistrale.pdf">Tesi</a></td>
-<td>Ph.D. in Statistics (Unipd)</td>
-</tr>
-</tbody>
-<tbody data-degree="Dottorato">
-<tr class="odd">
-<th colspan="4" class="group darkred" data-quarto-table-cell-role="th" scope="rowgroup">Dottorato <span class="group-count"> · 2</span></th>
-</tr>
-<tr class="even" data-status-heading="Conclusa">
-<th colspan="4" class="status" data-quarto-table-cell-role="th" scope="rowgroup">Concluse</th>
-</tr>
-<tr class="odd" data-year="2024" data-status="Conclusa" data-abroad="no">
-<td>2024</td>
-<td><span> <a href="https://davideagno.github.io">Davide Agnoletto</a> </span></td>
-<td><a href="https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf">Tesi</a></td>
-<td>Postdoctoral researcher (Duke)</td>
-</tr>
-<tr class="even" data-year="2023" data-status="Conclusa" data-abroad="no">
-<td>2023</td>
-<td><span> <a href="https://alessandrozito.github.io/web/">Alessandro Zito</a> (Duke) </span></td>
-<td><a href="https://alessandrozito.github.io/web/files/thesis_alezito.pdf">Tesi</a> · <a href="https://alessandrozito.github.io/web/files/defense_alezito.pdf">Slides</a></td>
-<td>Postdoctoral researcher (Harvard)</td>
-</tr>
-</tbody>
+<table class="table" aria-label="Tesi in corso e concluse" data-quarto-disable-processing="true">
+  <thead>
+    <tr>
+      <th>A.A.</th>
+      <th>Candidata/o</th>
+      <th>Materiale</th>
+      <th>
+        <em>Placement</em>
+      </th>
+    </tr>
+  </thead>
+  <tbody data-degree="Triennale">
+    <tr>
+      <th class="group blue" scope="rowgroup" colspan="4">
+        Triennale
+        <span class="group-count"> · 24</span>
+      </th>
+    </tr>
+    <tr data-status-heading="In corso">
+      <th class="status" scope="rowgroup" colspan="4">In corso</th>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Simone Cuzzocrea</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Alessandro Gabusi</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Matteo Mignogna</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Luca Monti</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+      <td>2026/27</td>
+      <td>
+        <span>Tommaso Moretti</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          CUNEF Universidad, Madrid, Spagna (<a href="https://www.cunef.edu/claustro-e-investigacion/naveiro-flores-roi/">Roi Naveiro</a>)
+        </span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Ludovico Prünster</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Giacomo Silano</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-status-heading="Conclusa">
+      <th class="status" scope="rowgroup" colspan="4">Concluse</th>
+    </tr>
+    <tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+      <td>2025/26</td>
+      <td>
+        <span>Giacomo Arrigoni</span>
+      </td>
+      <td>
+        <a href="files/papers/Arrigoni_triennale_908854.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+      <td>2025/26</td>
+      <td>
+        <span>Francesco Badolato</span>
+      </td>
+      <td>
+        <a href="files/papers/Badolato_triennale_909302.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+      <td>2025/26</td>
+      <td>
+        <span>Enrico Maria Pedol</span>
+      </td>
+      <td></td>
+      <td>M.Sc. in Statistics and Data Science (LMU Munich)</td>
+    </tr>
+    <tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+      <td>2025/26</td>
+      <td>
+        <span>Antonio Urso</span>
+      </td>
+      <td></td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Federico Boiocchi</span>
+      </td>
+      <td>
+        <a href="files/papers/Boiocchi_triennale_895221.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. DSBA (Bocconi)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Anna Ciapparelli</span>
+      </td>
+      <td></td>
+      <td>M.Sc. DSBA (Bocconi)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Giulio Maria Parisi</span>
+      </td>
+      <td></td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Giovanni Pomati</span>
+      </td>
+      <td></td>
+      <td>M.Sc. in Statistics (EPFL)</td>
+    </tr>
+    <tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+      <td>2023/24</td>
+      <td>
+        <span>Stefano Andreoli</span>
+      </td>
+      <td>
+        <a href="files/papers/Andreoli_triennale_880053.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+      <td>2023/24</td>
+      <td>
+        <span>Riccardo Cicuttin</span>
+      </td>
+      <td>
+        <a href="files/papers/Cicuttin_triennale_879735.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. in Mathematical Engineering (Polimi)</td>
+    </tr>
+    <tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+      <td>2022/23</td>
+      <td>
+        <span>Giulia De Innocentiis</span>
+      </td>
+      <td>
+        <a href="files/papers/DeInnocentiis_triennale_865084.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+      <td>2022/23</td>
+      <td>
+        <span>Tommaso Menghini</span>
+      </td>
+      <td>
+        <a href="files/papers/Menghini_triennale_864946.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+      <td>2022/23</td>
+      <td>
+        <span>Marco Nobili</span>
+      </td>
+      <td></td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+      <td>2021/22</td>
+      <td>
+        <span>Marco Carrettoni</span>
+      </td>
+      <td>
+        <a href="files/papers/Carrettoni_triennale_851292.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+      <td>2021/22</td>
+      <td>
+        <span>
+          <a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a>
+        </span>
+      </td>
+      <td></td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+      <td>2021/22</td>
+      <td>
+        <span>Erica Delvino</span>
+      </td>
+      <td>
+        <a href="files/papers/Delvino_triennale_851269.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+    <tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+      <td>2021/22</td>
+      <td>
+        <span>
+          <a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a>
+        </span>
+      </td>
+      <td>
+        <a href="files/papers/Petranzan_triennale_858541.pdf">Tesi</a>
+      </td>
+      <td>M.Sc. CLAMSES (Unimib)</td>
+    </tr>
+  </tbody>
+  <tbody data-degree="Magistrale">
+    <tr>
+      <th class="group orange" scope="rowgroup" colspan="4">
+        Magistrale
+        <span class="group-count"> · 19</span>
+      </th>
+    </tr>
+    <tr data-status-heading="In corso">
+      <th class="status" scope="rowgroup" colspan="4">In corso</th>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+      <td>2026/27</td>
+      <td>
+        <span>Giulia Biloni</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          Harvard University, USA (<a href="https://hsph.harvard.edu/profile/giovanni-parmigiani/">Giovanni Parmigiani</a>)
+        </span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+      <td>2026/27</td>
+      <td>
+        <span>William D'Angelo</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          University of Jyväskylä, Finlandia (<a href="https://www.jyu.fi/en/people/jennifer-kampe">Jennifer Kampe</a>)
+        </span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+      <td>2026/27</td>
+      <td>
+        <span>Giuseppe Grattacaso</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          The Ohio State University, USA (<a href="https://stat.osu.edu/people/paganin.1">Sally Paganin</a> e <a href="https://stat.osu.edu/people/russo.325">Massimiliano Russo</a>)
+        </span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+      <td>2026/27</td>
+      <td>
+        <span>Emanuele Saccardo</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-status-heading="Conclusa">
+      <th class="status" scope="rowgroup" colspan="4">Concluse</th>
+    </tr>
+    <tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+      <td>2025/26</td>
+      <td>
+        <span>Stefano Andreoli</span>
+      </td>
+      <td></td>
+      <td>
+        <i class="bi bi-mortarboard-fill phd" title="Dottorato di ricerca" aria-hidden="true"></i>
+        Ph.D. in Statistics (Duke)
+      </td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Gaia Addis</span>
+      </td>
+      <td></td>
+      <td>Data Scientist (Cosmo)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Francesco Bosco</span>
+      </td>
+      <td></td>
+      <td>Credit Risk Consultant (KPMG)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>
+          <a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a>
+        </span>
+      </td>
+      <td>
+        <a href="files/papers/Colello_magistrale.pdf">Tesi</a>
+      </td>
+      <td>
+        <i class="bi bi-mortarboard-fill phd" title="Dottorato di ricerca" aria-hidden="true"></i>
+        Ph.D. in Statistics (UT Austin)
+      </td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="yes">
+      <td>2024/25</td>
+      <td>
+        <span>Lidia Dell'Elba</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          NUS, Singapore (<a href="https://discovery.nus.edu.sg/13583-maria-de-iorio">prof.ssa Maria De Iorio</a>)
+        </span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Antonio Furfaro Serranò</span>
+      </td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Tommaso Menghini</span>
+      </td>
+      <td>
+        <a href="files/papers/Menghini_magistrale.pdf">Tesi</a>
+         · 
+        <a href="files/papers/Menghini_magistrale_slides.pdf">Slides</a>
+      </td>
+      <td>Statistician (Sigma Consulting)</td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Maria Regina Mucilli</span>
+      </td>
+      <td>
+        <a href="files/papers/Mucilli_magistrale_872352.pdf">Tesi</a>
+         · 
+        <a href="files/papers/Mucilli_magistrale_slides.pdf">Slides</a>
+      </td>
+      <td>
+        <i class="bi bi-mortarboard-fill phd" title="Dottorato di ricerca" aria-hidden="true"></i>
+        Ph.D. in Economics, Statistics and Data Science (Unimib)
+      </td>
+    </tr>
+    <tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+      <td>2024/25</td>
+      <td>
+        <span>Lucrezia Tusetti</span>
+      </td>
+      <td></td>
+      <td>Data Engineer (KPMG)</td>
+    </tr>
+    <tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+      <td>2023/24</td>
+      <td>
+        <span>Luna Cantaroni</span>
+      </td>
+      <td>
+        <a href="files/papers/Cantaroni_magistrale.pdf">Tesi</a>
+      </td>
+      <td>Data Scientist (PwC)</td>
+    </tr>
+    <tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+      <td>2023/24</td>
+      <td>
+        <span>Marco Carrettoni</span>
+      </td>
+      <td></td>
+      <td>Credit Risk Consultant (KPMG)</td>
+    </tr>
+    <tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+      <td>2023/24</td>
+      <td>
+        <span>
+          <a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a>
+        </span>
+      </td>
+      <td>
+        <a href="files/papers/Petranzan_magistrale_858541.pdf">Tesi</a>
+      </td>
+      <td>
+        <i class="bi bi-mortarboard-fill phd" title="Dottorato di ricerca" aria-hidden="true"></i>
+        Ph.D. in Economics, Statistics and Data Science (Unimib)
+      </td>
+    </tr>
+    <tr data-year="2022/2023" data-status="Conclusa" data-abroad="yes">
+      <td>2022/23</td>
+      <td>
+        <span>Christian Arlenghi</span>
+        <span class="visit">
+          <span class="visit-label">Tesi all’estero:</span>
+           
+          Oxford, UK (<a href="https://francescorampazzo.com">prof. Francesco Rampazzo</a>)
+        </span>
+      </td>
+      <td></td>
+      <td>Data Analyst (Deloitte)</td>
+    </tr>
+    <tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+      <td>2022/23</td>
+      <td>
+        <span>Gabriele Tinè</span>
+      </td>
+      <td>
+        <a href="files/papers/Tine_magistrale_826904.pdf">Tesi</a>
+      </td>
+      <td>Data Scientist (IRCCS Istituto Nazionale dei Tumori)</td>
+    </tr>
+    <tr data-year="2020/2021" data-status="Conclusa" data-abroad="no">
+      <td>2020/21</td>
+      <td>
+        <span>
+          <a href="https://davideagno.github.io">Davide Agnoletto</a>
+        </span>
+      </td>
+      <td>
+        <a href="files/papers/Agnoletto_magistrale.pdf">Tesi</a>
+      </td>
+      <td>
+        <i class="bi bi-mortarboard-fill phd" title="Dottorato di ricerca" aria-hidden="true"></i>
+        Ph.D. in Statistics (Unipd)
+      </td>
+    </tr>
+  </tbody>
+  <tbody data-degree="Dottorato">
+    <tr>
+      <th class="group darkred" scope="rowgroup" colspan="4">
+        Dottorato
+        <span class="group-count"> · 2</span>
+      </th>
+    </tr>
+    <tr data-status-heading="Conclusa">
+      <th class="status" scope="rowgroup" colspan="4">Concluse</th>
+    </tr>
+    <tr data-year="2024" data-status="Conclusa" data-abroad="no">
+      <td>2024</td>
+      <td>
+        <span>
+          <a href="https://davideagno.github.io">Davide Agnoletto</a>
+        </span>
+      </td>
+      <td>
+        <a href="https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf">Tesi</a>
+      </td>
+      <td>Postdoctoral researcher (Duke)</td>
+    </tr>
+    <tr data-year="2023" data-status="Conclusa" data-abroad="no">
+      <td>2023</td>
+      <td>
+        <span>
+          <a href="https://alessandrozito.github.io/web/">Alessandro Zito</a>
+           (Duke)
+        </span>
+      </td>
+      <td>
+        <a href="https://alessandrozito.github.io/web/files/thesis_alezito.pdf">Tesi</a>
+         · 
+        <a href="https://alessandrozito.github.io/web/files/defense_alezito.pdf">Slides</a>
+      </td>
+      <td>Postdoctoral researcher (Harvard)</td>
+    </tr>
+  </tbody>
 </table>
 <script src="assets/tesi.js" defer=""></script>
 </div>

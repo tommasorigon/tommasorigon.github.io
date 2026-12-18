@@ -112,6 +112,7 @@ L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore 
 }
 #theses .visit { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
 #theses .visit-label { font-style: italic; }
+#theses .phd { color: #DF0606; margin-right: .35rem; }
 @media (max-width: 760px) {
   #thesis-filters { gap: .6rem 1rem; }
   #theses table, #theses tbody, #theses tr, #theses td, #theses th { display: block; }
@@ -205,7 +206,17 @@ student_row <- function(i) {
       if (nzchar(x$thesis) && nzchar(x$slides)) " · ",
       if (nzchar(x$slides)) linked("Slides", x$slides)
     ),
-    tags$td(if (x$status == "Conclusa") x$placement)
+    tags$td(if (x$status == "Conclusa") placement(x$placement))
+  )
+}
+
+# Placements in a doctoral programme get a graduation-cap icon.
+placement <- function(text) {
+  if (!grepl("^Ph\\.D\\.", text)) return(text)
+  htmltools::tagList(
+    tags$i(class = "bi bi-mortarboard-fill phd", title = "Dottorato di ricerca",
+           `aria-hidden` = "true"),
+    text
   )
 }
 
@@ -239,6 +250,7 @@ degree_group <- function(degree) {
 
 register <- tags$table(
   class = "table", `aria-label` = "Tesi in corso e concluse",
+  `data-quarto-disable-processing` = "true",
   tags$thead(tags$tr(
     tags$th("A.A."), tags$th("Candidata/o"), tags$th("Materiale"),
     tags$th(tags$em("Placement"))

@@ -39,7 +39,7 @@
 
   const { query, degree, year, status, abroad } = form.elements;
   const reset = form.querySelector("button[type=reset]");
-  const years = [...new Set(rows.map(({ row }) => row.dataset.year))];
+  const years = [...new Set(rows.map(({ row }) => row.dataset.year).filter(Boolean))];
   for (const y of years.sort().reverse()) year.add(new Option(shortYear(y), y));
 
   function filter() {

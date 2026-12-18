@@ -234,7 +234,7 @@ ul.task-list li input[type="checkbox"] {
   color: #777;
   padding: .9rem .5rem .25rem;
 }
-#theses .visit { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
+#theses .visit, #theses .degree-institution { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
 #theses .visit-label { font-style: italic; }
 #theses .phd { color: #DF0606; margin-right: .35rem; }
 @media (max-width: 760px) {
@@ -261,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
   <label class="chip"><input type="checkbox" name="abroad"><span><i class="bi bi-globe2" aria-hidden="true"></i>All’estero</span></label>
   <button type="reset" hidden="">Azzera filtri</button>
 </form>
-<p id="thesis-count" role="status">45 tesi</p>
+<p id="thesis-count" role="status">49 tesi</p>
 <table class="table" aria-label="Tesi in corso e concluse" data-quarto-disable-processing="true">
   <thead>
     <tr>
@@ -742,11 +742,64 @@ ul.task-list li input[type="checkbox"] {
     <tr>
       <th class="group darkred" scope="rowgroup" colspan="4">
         Dottorato
-        <span class="group-count"> · 2</span>
+        <span class="group-count"> · 6</span>
       </th>
+    </tr>
+    <tr data-status-heading="In corso">
+      <th class="status" scope="rowgroup" colspan="4">In corso</th>
+    </tr>
+    <tr data-year="" data-status="In corso" data-abroad="no">
+      <td></td>
+      <td>
+        <span>
+          <a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a>
+        </span>
+        <span class="degree-institution">Università di Milano-Bicocca</span>
+      </td>
+      <td></td>
+      <td></td>
     </tr>
     <tr data-status-heading="Conclusa">
       <th class="status" scope="rowgroup" colspan="4">Concluse</th>
+    </tr>
+    <tr data-year="2026" data-status="Conclusa" data-abroad="no">
+      <td>2026</td>
+      <td>
+        <span>
+          <a href="https://lucapresicce.github.io/">Luca Presicce</a>
+        </span>
+        <span class="degree-institution">Università di Milano-Bicocca</span>
+      </td>
+      <td>
+        <a href="https://boa.unimib.it/handle/10281/595381">Tesi</a>
+      </td>
+      <td>Postdoctoral Fellow (Johns Hopkins University)</td>
+    </tr>
+    <tr data-year="2025" data-status="Conclusa" data-abroad="no">
+      <td>2025</td>
+      <td>
+        <span>
+          <a href="https://it.linkedin.com/in/riccardo-cogo-phd-9039a6150/it">Riccardo Cogo</a>
+        </span>
+        <span class="degree-institution">Università di Milano-Bicocca</span>
+      </td>
+      <td>
+        <a href="https://boa.unimib.it/handle/10281/542941">Tesi</a>
+      </td>
+      <td>Senior Data Scientist (Intesa Sanpaolo)</td>
+    </tr>
+    <tr data-year="2025" data-status="Conclusa" data-abroad="no">
+      <td>2025</td>
+      <td>
+        <span>
+          <a href="https://www.linkedin.com/in/ching-lung-hsu">Ching-Lung Hsu</a>
+        </span>
+        <span class="degree-institution">Duke University</span>
+      </td>
+      <td>
+        <a href="https://dukespace.lib.duke.edu/items/3d98ace7-cdf2-46e3-a43f-f6d3a6e802c9">Tesi</a>
+      </td>
+      <td>Google</td>
     </tr>
     <tr data-year="2024" data-status="Conclusa" data-abroad="no">
       <td>2024</td>
@@ -754,6 +807,7 @@ ul.task-list li input[type="checkbox"] {
         <span>
           <a href="https://davideagno.github.io">Davide Agnoletto</a>
         </span>
+        <span class="degree-institution">Università di Padova</span>
       </td>
       <td>
         <a href="https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf">Tesi</a>
@@ -765,8 +819,8 @@ ul.task-list li input[type="checkbox"] {
       <td>
         <span>
           <a href="https://alessandrozito.github.io/web/">Alessandro Zito</a>
-           (Duke)
         </span>
+        <span class="degree-institution">Duke University</span>
       </td>
       <td>
         <a href="https://alessandrozito.github.io/web/files/thesis_alezito.pdf">Tesi</a>

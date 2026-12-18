@@ -110,7 +110,7 @@ L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore 
   color: #777;
   padding: .9rem .5rem .25rem;
 }
-#theses .visit { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
+#theses .visit, #theses .degree-institution { display: block; font-size: .9em; color: #555; margin-top: .1rem; }
 #theses .visit-label { font-style: italic; }
 #theses .phd { color: #DF0606; margin-right: .35rem; }
 @media (max-width: 760px) {
@@ -195,10 +195,10 @@ student_row <- function(i) {
     `data-abroad` = if (nzchar(x$institution)) "yes" else "no",
     tags$td(short_year(x$year)),
     tags$td(
-      tags$span(
-        linked(name, x$website),
-        if (nzchar(x$degree_institution)) paste0(" (", x$degree_institution, ")")
-      ),
+      tags$span(linked(name, x$website)),
+      if (nzchar(x$degree_institution)) {
+        tags$span(class = "degree-institution", x$degree_institution)
+      },
       visit(x)
     ),
     tags$td(

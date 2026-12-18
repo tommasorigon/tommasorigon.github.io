@@ -181,7 +181,13 @@ a.link-tag:hover {
 
 /* Publication list: keep lines to a readable length. */
 #papers {
-  max-width: 52rem;
+  max-width: 56rem;
+}
+
+@media (max-width: 991.98px) {
+  #papers {
+    margin-inline: -.5rem;
+  }
 }
 
 /* The site name in the navbar is shown only when the menu is collapsed. */

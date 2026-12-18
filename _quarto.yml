@@ -5,6 +5,7 @@ project:
     - "**/*.qmd"
   resources:
     - fonts/
+    - files/cv_Rigon.pdf
     - post/redditi/
 
 website:
@@ -39,7 +40,7 @@ website:
       - href: tesi.qmd
         text: Thesis Information (ITA)
       - href: post.qmd
-        text: Blogpost
+        text: Blog
 
 format:
   html:

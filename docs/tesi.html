@@ -156,405 +156,768 @@ ul.task-list li input[type="checkbox"] {
 <section id="studenti-e-tesi-passate" class="level2 central">
 <h2 class="central anchored" data-anchor-id="studenti-e-tesi-passate">Tesi in corso e concluse</h2>
 <p>L’elenco comprende alcuni degli studenti che seguo o ho seguito come relatore o correlatore. Per le tesi in corso, le sedi estere indicate si riferiscono ai soggiorni previsti nel 2027. Per chi ha già conseguito il titolo, riporto anche il percorso successivo, quando noto.</p>
-<div class="small-table">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 8%">
-<col style="width: 11%">
-<col style="width: 18%">
-<col style="width: 12%">
-<col style="width: 31%">
-<col style="width: 20%">
-</colgroup>
+<style>
+#thesis-filters {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: .6rem;
+  align-items: center;
+  margin-bottom: .8rem;
+}
+#thesis-filters label { grid-column: 1 / -2; cursor: pointer; }
+#thesis-filters button { justify-self: end; }
+#theses [hidden] { display: none !important; }
+#theses table { width: 100%; font-size: .88em; }
+#theses td { vertical-align: top; }
+#theses td:first-child { white-space: nowrap; }
+#theses tbody th { padding-top: 1.2rem; }
+#theses .group-count { font-weight: normal; color: #555; }
+@media (max-width: 760px) {
+  #thesis-filters { grid-template-columns: 1fr 1fr; }
+  #thesis-filters input[type=search], #thesis-filters select:last-of-type { grid-column: 1 / -1; }
+  #theses table, #theses tbody, #theses tr, #theses td, #theses th { display: block; }
+  #theses thead, #theses tr[data-abroad=no] td:last-child,
+  #theses td:nth-child(3):not(:has(a)) { display: none; }
+  #theses td { border: 0; padding: .1rem 0; }
+  #theses td:first-child { float: right; color: #555; margin-left: .5rem; }
+  #theses td:nth-child(2) { font-weight: bold; }
+  #theses td:nth-child(5)::before { content: "Tesi all’estero · "; color: #555; }
+  #theses tr { padding: .5rem 0; border-bottom: 1px solid #ddd; }
+}
+</style>
+<div id="theses">
+<form id="thesis-filters" hidden="" role="search" aria-label="Filtra le tesi">
+<input class="form-control" type="search" name="query" aria-label="Cerca nelle tesi" placeholder="Cerca per nome, sede o placement…"> <select class="form-select" name="degree" aria-label="Livello"><option value="">Tutti i livelli</option></select> <select class="form-select" name="year" aria-label="Anno"><option value="">Tutti gli anni</option></select> <select class="form-select" name="status" aria-label="Stato"><option value="">Tutti gli stati</option></select> <label><input type="checkbox" name="abroad"> Solo tesi all’estero</label> <button class="btn btn-sm btn-outline-secondary" type="reset">Azzera filtri</button>
+</form>
+<p id="thesis-count" role="status">
+44 tesi
+</p>
+<table class="table" aria-label="Tesi in corso e concluse">
 <thead>
-<tr class="header">
-<th style="text-align: center;">A.A.</th>
-<th style="text-align: center;">Laurea</th>
-<th style="text-align: left;">Candidata/o</th>
-<th style="text-align: left;">Materiale</th>
-<th style="text-align: left;"><em>Placement</em></th>
-<th style="text-align: left;">Tesi all’estero</th>
+<tr>
+<th>
+A.A.
+</th>
+<th>
+Candidata/o
+</th>
+<th>
+Materiale
+</th>
+<th>
+<em>Placement</em>
+</th>
+<th>
+Tesi all’estero
+</th>
 </tr>
 </thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"><strong>Laurea Triennale</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<tbody data-degree="Triennale">
+<tr>
+<th scope="rowgroup" colspan="5">
+<span class="blue">Triennale</span> <span class="group-count"> · 24</span>
+</th>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2021/2022</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;"><a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a></td>
-<td style="text-align: left;"><a href="files/papers/Petranzan_triennale_858541.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Simone Cuzzocrea
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2021/2022</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Marco Carrettoni</td>
-<td style="text-align: left;"><a href="files/papers/Carrettoni_triennale_851292.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Alessandro Gabusi
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2021/2022</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Erica Delvino</td>
-<td style="text-align: left;"><a href="files/papers/Delvino_triennale_851269.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Matteo Mignogna
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2021/2022</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;"><a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Luca Monti
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2022/2023</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Giulia De Innocentiis</td>
-<td style="text-align: left;"><a href="files/papers/DeInnocentiis_triennale_865084.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+<td>
+2026/2027
+</td>
+<td>
+Tommaso Moretti
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+CUNEF Universidad, Madrid, Spagna (Roi Naveiro)
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2022/2023</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Tommaso Menghini</td>
-<td style="text-align: left;"><a href="files/papers/Menghini_triennale_864946.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Ludovico Prünster
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2022/2023</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Marco Nobili</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="no">
+<td>
+2026/2027
+</td>
+<td>
+Giacomo Silano
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2023/2024</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Stefano Andreoli</td>
-<td style="text-align: left;"><a href="files/papers/Andreoli_triennale_880053.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+<td>
+2025/2026
+</td>
+<td>
+Giacomo Arrigoni
+</td>
+<td>
+<a href="files/papers/Arrigoni_triennale_908854.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2023/2024</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Riccardo Cicuttin</td>
-<td style="text-align: left;"><a href="files/papers/Cicuttin_triennale_879735.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. in Mathematical Engineering (Polimi)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+<td>
+2025/2026
+</td>
+<td>
+Francesco Badolato
+</td>
+<td>
+<a href="files/papers/Badolato_triennale_909302.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Anna Ciapparelli</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. DSBA (Bocconi)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+<td>
+2025/2026
+</td>
+<td>
+Enrico Maria Pedol
+</td>
+<td>
+</td>
+<td>
+M.Sc. in Statistics and Data Science (LMU Munich)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Federico Boiocchi</td>
-<td style="text-align: left;"><a href="files/papers/Boiocchi_triennale_895221.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. DSBA (Bocconi)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+<td>
+2025/2026
+</td>
+<td>
+Antonio Urso
+</td>
+<td>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Giulio Maria Parisi</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Federico Boiocchi
+</td>
+<td>
+<a href="files/papers/Boiocchi_triennale_895221.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. DSBA (Bocconi)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Giovanni Pomati</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. in Statistics (EPFL)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Anna Ciapparelli
+</td>
+<td>
+</td>
+<td>
+M.Sc. DSBA (Bocconi)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2025/2026</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Enrico Maria Pedol</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. in Statistics and Data Science (LMU Munich)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Giulio Maria Parisi
+</td>
+<td>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2025/2026</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Antonio Urso</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Giovanni Pomati
+</td>
+<td>
+</td>
+<td>
+M.Sc. in Statistics (EPFL)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2025/2026</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Giacomo Arrigoni</td>
-<td style="text-align: left;"><a href="files/papers/Arrigoni_triennale_908854.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+<td>
+2023/2024
+</td>
+<td>
+Stefano Andreoli
+</td>
+<td>
+<a href="files/papers/Andreoli_triennale_880053.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2025/2026</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Francesco Badolato</td>
-<td style="text-align: left;"><a href="files/papers/Badolato_triennale_909302.pdf">Tesi</a></td>
-<td style="text-align: left;">M.Sc. CLAMSES (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+<td>
+2023/2024
+</td>
+<td>
+Riccardo Cicuttin
+</td>
+<td>
+<a href="files/papers/Cicuttin_triennale_879735.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. in Mathematical Engineering (Polimi)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Simone Cuzzocrea</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+<td>
+2022/2023
+</td>
+<td>
+Giulia De Innocentiis
+</td>
+<td>
+<a href="files/papers/DeInnocentiis_triennale_865084.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Alessandro Gabusi</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+<td>
+2022/2023
+</td>
+<td>
+Tommaso Menghini
+</td>
+<td>
+<a href="files/papers/Menghini_triennale_864946.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Matteo Mignogna</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+<td>
+2022/2023
+</td>
+<td>
+Marco Nobili
+</td>
+<td>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Luca Monti</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+<td>
+2021/2022
+</td>
+<td>
+Marco Carrettoni
+</td>
+<td>
+<a href="files/papers/Carrettoni_triennale_851292.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Tommaso Moretti</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;">CUNEF Universidad, Madrid, Spagna (Roi Naveiro)</td>
+<tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+<td>
+2021/2022
+</td>
+<td>
+<a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a>
+</td>
+<td>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Ludovico Prünster</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+<td>
+2021/2022
+</td>
+<td>
+Erica Delvino
+</td>
+<td>
+<a href="files/papers/Delvino_triennale_851269.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="blue">Triennale</span></td>
-<td style="text-align: left;">Giacomo Silano</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;"></td>
+<tr data-year="2021/2022" data-status="Conclusa" data-abroad="no">
+<td>
+2021/2022
+</td>
+<td>
+<a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a>
+</td>
+<td>
+<a href="files/papers/Petranzan_triennale_858541.pdf">Tesi</a>
+</td>
+<td>
+M.Sc. CLAMSES (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"><strong>Laurea Magistrale</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+</tbody>
+<tbody data-degree="Magistrale">
+<tr>
+<th scope="rowgroup" colspan="5">
+<span class="orange">Magistrale</span> <span class="group-count"> · 18</span>
+</th>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2020/2021</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;"><a href="https://davideagno.github.io">Davide Agnoletto</a></td>
-<td style="text-align: left;"><a href="files/papers/Agnoletto_magistrale.pdf">Tesi</a></td>
-<td style="text-align: left;">Ph.D.&nbsp;in Statistics (Unipd)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+<td>
+2026/2027
+</td>
+<td>
+Giulia Biloni
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+Harvard University, USA (Giovanni Parmigiani)
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2022/2023</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Gabriele Tinè</td>
-<td style="text-align: left;"><a href="files/papers/Tine_magistrale_826904.pdf">Tesi</a></td>
-<td style="text-align: left;">Data Scientist (IRCCS Istituto Nazionale dei Tumori)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+<td>
+2026/2027
+</td>
+<td>
+William D’Angelo
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+University of Jyväskylä, Finlandia (Jennifer Kampe)
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2022/2023</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Christian Arlenghi</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Data Analyst (Deloitte)</td>
-<td style="text-align: left;">Oxford, UK (prof. <a href="https://francescorampazzo.com">Francesco Rampazzo</a>)</td>
+<tr data-year="2026/2027" data-status="In corso" data-abroad="yes">
+<td>
+2026/2027
+</td>
+<td>
+Giuseppe Grattacaso
+</td>
+<td>
+</td>
+<td>
+<em>in corso</em>
+</td>
+<td>
+The Ohio State University, USA (Sally Paganin e Massimiliano Russo)
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2023/2024</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;"><a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a></td>
-<td style="text-align: left;"><a href="files/papers/Petranzan_magistrale_858541.pdf">Tesi</a></td>
-<td style="text-align: left;">Ph.D.&nbsp;in Economics, Statistics and Data Science (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2025/2026" data-status="Conclusa" data-abroad="no">
+<td>
+2025/2026
+</td>
+<td>
+Stefano Andreoli
+</td>
+<td>
+</td>
+<td>
+Ph.D.&nbsp;in Statistics (Duke)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2023/2024</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Luna Cantaroni</td>
-<td style="text-align: left;"><a href="files/papers/Cantaroni_magistrale.pdf">Tesi</a></td>
-<td style="text-align: left;">Data Scientist (PwC)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Gaia Addis
+</td>
+<td>
+</td>
+<td>
+Data Scientist (Cosmo)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2023/2024</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Marco Carrettoni</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Credit Risk Consultant (KPMG)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Francesco Bosco
+</td>
+<td>
+</td>
+<td>
+Credit Risk Consultant (KPMG)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Francesco Bosco</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Credit Risk Consultant (KPMG)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+<a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a>
+</td>
+<td>
+<a href="files/papers/Colello_magistrale.pdf">Tesi</a>
+</td>
+<td>
+Ph.D.&nbsp;in Statistics (UT Austin)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;"><a href="https://stat.utexas.edu/directory/alessandro-colello">Alessandro Colello</a></td>
-<td style="text-align: left;"><a href="files/papers/Colello_magistrale.pdf">Tesi</a></td>
-<td style="text-align: left;">Ph.D.&nbsp;in Statistics (UT Austin)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="yes">
+<td>
+2024/2025
+</td>
+<td>
+Lidia Dell’Elba
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+NUS, Singapore <span> (<a href="https://discovery.nus.edu.sg/13583-maria-de-iorio">prof.ssa Maria De Iorio</a>) </span>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Maria Regina Mucilli</td>
-<td style="text-align: left;"><a href="files/papers/Mucilli_magistrale_872352.pdf">Tesi</a> - <a href="files/papers/Mucilli_magistrale_slides.pdf">Slides</a></td>
-<td style="text-align: left;">Ph.D.&nbsp;in Economics, Statistics and Data Science (Unimib)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Antonio Furfaro Serranò
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Tommaso Menghini</td>
-<td style="text-align: left;"><a href="files/papers/Menghini_magistrale.pdf">Tesi</a> - <a href="files/papers/Menghini_magistrale_slides.pdf">Slides</a></td>
-<td style="text-align: left;">Statistician (Sigma Consulting)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Tommaso Menghini
+</td>
+<td>
+<a href="files/papers/Menghini_magistrale.pdf">Tesi</a> · <a href="files/papers/Menghini_magistrale_slides.pdf">Slides</a>
+</td>
+<td>
+Statistician (Sigma Consulting)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Gaia Addis</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Data Scientist (Cosmo)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Maria Regina Mucilli
+</td>
+<td>
+<a href="files/papers/Mucilli_magistrale_872352.pdf">Tesi</a> · <a href="files/papers/Mucilli_magistrale_slides.pdf">Slides</a>
+</td>
+<td>
+Ph.D.&nbsp;in Economics, Statistics and Data Science (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Lidia Dell’Elba</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">NUS, Singapore (prof.ssa <a href="https://discovery.nus.edu.sg/13583-maria-de-iorio">Maria De Iorio</a>)</td>
+<tr data-year="2024/2025" data-status="Conclusa" data-abroad="no">
+<td>
+2024/2025
+</td>
+<td>
+Lucrezia Tusetti
+</td>
+<td>
+</td>
+<td>
+Data Engineer (KPMG)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Antonio Furfaro Serranò</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+<td>
+2023/2024
+</td>
+<td>
+Luna Cantaroni
+</td>
+<td>
+<a href="files/papers/Cantaroni_magistrale.pdf">Tesi</a>
+</td>
+<td>
+Data Scientist (PwC)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2024/2025</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Lucrezia Tusetti</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Data Engineer (KPMG)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+<td>
+2023/2024
+</td>
+<td>
+Marco Carrettoni
+</td>
+<td>
+</td>
+<td>
+Credit Risk Consultant (KPMG)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2025/2026</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Stefano Andreoli</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Ph.D.&nbsp;in Statistics (Duke)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2023/2024" data-status="Conclusa" data-abroad="no">
+<td>
+2023/2024
+</td>
+<td>
+<a href="https://sites.google.com/campus.unimib.it/anna-petranzan/">Anna Petranzan</a>
+</td>
+<td>
+<a href="files/papers/Petranzan_magistrale_858541.pdf">Tesi</a>
+</td>
+<td>
+Ph.D.&nbsp;in Economics, Statistics and Data Science (Unimib)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Giulia Biloni</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;">Harvard University, USA (Giovanni Parmigiani)</td>
+<tr data-year="2022/2023" data-status="Conclusa" data-abroad="yes">
+<td>
+2022/2023
+</td>
+<td>
+Christian Arlenghi
+</td>
+<td>
+</td>
+<td>
+Data Analyst (Deloitte)
+</td>
+<td>
+Oxford, UK <span> (<a href="https://francescorampazzo.com">prof. Francesco Rampazzo</a>) </span>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">William D’Angelo</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;">University of Jyväskylä, Finlandia (Jennifer Kampe)</td>
+<tr data-year="2022/2023" data-status="Conclusa" data-abroad="no">
+<td>
+2022/2023
+</td>
+<td>
+Gabriele Tinè
+</td>
+<td>
+<a href="files/papers/Tine_magistrale_826904.pdf">Tesi</a>
+</td>
+<td>
+Data Scientist (IRCCS Istituto Nazionale dei Tumori)
+</td>
+<td>
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2026/2027</td>
-<td style="text-align: center;"><span class="orange">Magistrale</span></td>
-<td style="text-align: left;">Giuseppe Grattacaso</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"><em>in corso</em></td>
-<td style="text-align: left;">The Ohio State University, USA (Sally Paganin e Massimiliano Russo)</td>
+<tr data-year="2020/2021" data-status="Conclusa" data-abroad="no">
+<td>
+2020/2021
+</td>
+<td>
+<a href="https://davideagno.github.io">Davide Agnoletto</a>
+</td>
+<td>
+<a href="files/papers/Agnoletto_magistrale.pdf">Tesi</a>
+</td>
+<td>
+Ph.D.&nbsp;in Statistics (Unipd)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"><strong>Dottorato di Ricerca</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+</tbody>
+<tbody data-degree="Dottorato">
+<tr>
+<th scope="rowgroup" colspan="5">
+<span class="darkred">Dottorato</span> <span class="group-count"> · 2</span>
+</th>
 </tr>
-<tr class="even">
-<td style="text-align: center;">2023</td>
-<td style="text-align: center;"><span class="darkred"><strong>Ph.D.</strong></span> (Duke)</td>
-<td style="text-align: left;"><a href="https://alessandrozito.github.io/web/">Alessandro Zito</a></td>
-<td style="text-align: left;"><a href="https://alessandrozito.github.io/web/files/thesis_alezito.pdf">Tesi</a> - <a href="https://alessandrozito.github.io/web/files/defense_alezito.pdf">Slides</a></td>
-<td style="text-align: left;">Postdoctoral researcher (Harvard)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2024" data-status="Conclusa" data-abroad="no">
+<td>
+2024
+</td>
+<td>
+<a href="https://davideagno.github.io">Davide Agnoletto</a>
+</td>
+<td>
+<a href="https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf">Tesi</a>
+</td>
+<td>
+Postdoctoral researcher (Duke)
+</td>
+<td>
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: center;">2024</td>
-<td style="text-align: center;"><span class="darkred"><strong>Ph.D.</strong></span></td>
-<td style="text-align: left;"><a href="https://davideagno.github.io">Davide Agnoletto</a></td>
-<td style="text-align: left;"><a href="https://www.research.unipd.it/retrieve/2d452b9b-ee95-4a6a-b0d5-9da3429643b4/Tesi_Agnoletto.pdf">Tesi</a></td>
-<td style="text-align: left;">Postdoctoral researcher (Duke)</td>
-<td style="text-align: left;"></td>
+<tr data-year="2023" data-status="Conclusa" data-abroad="no">
+<td>
+2023
+</td>
+<td>
+<a href="https://alessandrozito.github.io/web/">Alessandro Zito</a> (Duke)
+</td>
+<td>
+<a href="https://alessandrozito.github.io/web/files/thesis_alezito.pdf">Tesi</a> · <a href="https://alessandrozito.github.io/web/files/defense_alezito.pdf">Slides</a>
+</td>
+<td>
+Postdoctoral researcher (Harvard)
+</td>
+<td>
+</td>
 </tr>
 </tbody>
 </table>
+<script src="assets/tesi.js" defer=""></script>
 </div>
 <!-- ## FAQ {.central} -->
 <!-- 1.  [Devo ancora finire gli esami, posso cominciare a lavorare alla tesi?]{.blue} Sì, anzi è caldamente raccomandato chiedere informazioni prima del superamento di tutti gli esami. Tuttavia, la scrittura della tesi di laurea è un lavoro a tempo pieno che necessita di [almeno un paio di mesi]{.blue} per una tesi triennale e anche più tempo per una tesi magistrale. Ovviamente, non è possibile laurearsi senza aver superato tutti gli esami. Pertanto, si consiglia di concluderli prima di cominciare a lavorare alla tesi. -->

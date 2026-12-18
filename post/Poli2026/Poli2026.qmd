@@ -22,6 +22,7 @@ format:
   revealjs:
     output-file: Polimi2026_slides.html
 format-links: true
+categories: talk
 ---
 
 ## Short Bio

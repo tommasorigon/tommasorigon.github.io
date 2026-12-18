@@ -8,7 +8,9 @@ listing:
   max-description-length: 250
   fields: [date, title, subtitle, description, image]
   contents: post
-  categories: true
+  categories: false
+  exclude:
+    categories: talk
   sort:
     - "date desc"
   max-items: 15

@@ -1,5 +1,6 @@
 ---
 pagetitle: "Short Bio"
+description: "Academic positions and education of Tommaso Rigon, Associate Professor of Statistics at the University of Milano-Bicocca."
 ---
 
 <style>

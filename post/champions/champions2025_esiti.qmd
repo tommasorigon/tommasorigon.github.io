@@ -37,7 +37,7 @@ quotazioni <- read.table("quotazioni2025.csv", dec = ",", sep = ";", header = TR
 
 ## Le previsioni principali
 
-Anzitutto, facciamo il punto sulle affermazioni fatte in TV o [nel mio post](champions.html).  
+Anzitutto, facciamo il punto sulle affermazioni fatte in TV o [nel mio post](champions2025.html).  
 
 - [Previsione corretta]{.blue}. L'Inter è passata direttamente agli ottavi di finale, classificandosi tra le prime quattro posizioni, come previsto.
 - [Previsione errata]{.orange}. Il Milan non è passato agli ottavi, nonostante avesse l'82% di probabilità di farlo.  

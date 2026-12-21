@@ -6,6 +6,7 @@ about:
   template: solana
   image-width: 8em
   image: images/profile-bubble.jpg
+  image-alt: "Portrait of Tommaso Rigon"
   image-shape: round
   links:
     - icon: journal-text
@@ -21,6 +22,12 @@ about:
       text: "Github"
       href: https://github.com/tommasorigon
 ---
+
+<style>
+@media (max-width: 991.98px) {
+  .quarto-about-solana .about-image { align-self: center; }
+}
+</style>
 
 ----------------------------------------------------------------
 

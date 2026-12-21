@@ -1,5 +1,8 @@
 ---
 title: 'Informazioni per la tesi di laurea'
+description-meta: &descrizione "Informazioni per chi vuole svolgere la tesi con Tommaso Rigon (Università di Milano-Bicocca): argomenti, uso dell'IA, template LaTeX ed elenco delle tesi."
+open-graph:
+  description: *descrizione
 lang: it
 ---
 

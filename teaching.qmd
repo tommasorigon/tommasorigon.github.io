@@ -1,5 +1,6 @@
 ---
 pagetitle: "Teaching & Slides"
+description: "Courses taught by Tommaso Rigon at the University of Milano-Bicocca, with lecture materials and slides of talks and seminars."
 ---
 
 ## Teaching @ Unimib {.central}
@@ -48,19 +49,13 @@ pagetitle: "Teaching & Slides"
 
 ## Open Day, Scienze Statistiche ed Economiche (SSE) {.central}
 
-:::: {layout="[30, 80, 30]"}
-
-:::{#blackspace1}
-:::
+<style>
+#video { max-width: 34rem; margin-inline: auto; }
+</style>
 
 :::{#video}
 {{< video https://www.youtube.com/embed/PtOihLTn444?si=JxaXDsVEQbyu9EbH&amp;start=461 >}}
 :::
-
-:::{#blackspace2}
-:::
-
-::::
 
 - [[Slides]](files/slides/SSE_OpenDay.pdf). *Open Day, Scienze Statistiche ed Economiche (SSE)*, Università Milano-Bicocca, Dicembre 2022. 
 

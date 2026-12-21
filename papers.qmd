@@ -1,5 +1,6 @@
 ---
 pagetitle: "Papers"
+description: "Publications by Tommaso Rigon: preprints, journal articles, discussions and conference proceedings, mostly on Bayesian statistics."
 ---
 
 ## Papers {.central}
